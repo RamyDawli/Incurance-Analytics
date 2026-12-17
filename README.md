@@ -12,6 +12,6 @@ This repository contains three projects focused on statistical modelling, predic
 
 ## Tools & Technologies
 
-Python, R, Pandas, NumPy, Statsmodels, Scikit-learn, LightGBM, GAMs, GLMs, Matplotlib.
+Python, Pandas, NumPy, Statsmodels, Scikit-learn, LightGBM, GAMs, GLMs, Matplotlib.
 
 **Focus areas:** Insurance Analytics · Actuarial Modelling · Predictive Analytics · Risk Assessment · Statistical Learning
